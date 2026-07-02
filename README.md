@@ -5,7 +5,7 @@
 Python Backend / AI Service Developer
 
 - Python
-- -FastAPI
+- FastAPI
 - MySQL
 - scikit-learn
 - OpenAI API
